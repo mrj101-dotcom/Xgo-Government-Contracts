@@ -1,3 +1,5 @@
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
 # Xgo Government Smart Contracts Suite
 
 A suite of **10 original Solidity smart contracts** covering real government use cases in a transparent, auditable way — voting, land registry, benefits, procurement, identity, treasury, licences, tax, grants, and a public audit log.
@@ -110,3 +112,7 @@ government-contracts-xgo/
 ## Licence
 
 MIT — see the `SPDX-License-Identifier: MIT` header in each contract.
+
+## Contribute
+
+Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.

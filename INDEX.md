@@ -1,3 +1,5 @@
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
 # Xgo Government Smart Contracts Suite — Index
 
 Solidity `^0.8.20` · solc **0.8.26** · 10/10 compile PASS, 0 warnings · **1,967 lines total**
